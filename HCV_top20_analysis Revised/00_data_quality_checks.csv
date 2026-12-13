@@ -1,0 +1,8 @@
+Model,Homophily,Runs,Replicate IDs unique,Missing numeric cells
+M3,high,100,True,0
+M3,none,100,True,0
+M4,high,100,True,0
+M4,none,100,True,0
+M5,high,100,True,0
+M5,none,100,True,0
+ALL,enrichment check,600,True,0
